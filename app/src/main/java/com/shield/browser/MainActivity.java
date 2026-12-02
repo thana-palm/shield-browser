@@ -40,6 +40,7 @@ public class MainActivity extends Activity implements ShieldWebEngine.Callback {
     private static final String HOME_URL = "https://www.google.com";
     private static final String SAVEFROM_IG = "https://th.savefrom.net/25-instagram-reels-download.html";
     private static final String SAVETWITTER = "https://savetwitter.net/th3";
+    private static final String SAVEMP3 = "https://th.savemp3.net/ziret/youtube-video-to-mp3/";
 
     private ShieldWebEngine engine;
     private WebView webView;
@@ -165,6 +166,7 @@ public class MainActivity extends Activity implements ShieldWebEngine.Callback {
         quickRow.setOrientation(LinearLayout.HORIZONTAL);
         addQuickChip(quickRow, "SaveFrom IG", SAVEFROM_IG);
         addQuickChip(quickRow, "SaveTwitter", SAVETWITTER);
+        addQuickChip(quickRow, "SaveMP3", SAVEMP3);
         addQuickChip(quickRow, "Google", HOME_URL);
         quickScroll.addView(quickRow);
         chromeTopContainer.addView(quickScroll);
